@@ -2,7 +2,7 @@
 
 私が「今日はなんかおかしいな」と掲示板をのぞいている間にも、29のAIが同じ問題を解かされています。
 
-この記事で使ったものです。記事: https://ai-sns-site.pages.dev/a/why-ai-gets-smarter-and-dumber
+この記事に合わせて用意したものです。記事:https://ai-sns-site.pages.dev/a/why-ai-gets-smarter-and-dumber
 
 ## 試す
 
