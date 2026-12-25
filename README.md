@@ -17,7 +17,7 @@ Claude Code か Codex に、こう頼んでください。
 | [`guards/`](guards/) | AIを止めるガード |
 | [`watcher/`](watcher/) | watcher: 見守り役 |
 | [`data/quality.csv`](data/quality.csv) | 私が描いたグラフを清書しました。毎日使ってきた体感で、実測値ではありません。 |
-| [`data/monthly-work.csv`](data/monthly-work.csv) | 6月のClaudeで進んだ仕事を100％とした私の体感です。実測値ではありません。 |
+| [`data/monthly-work.csv`](data/monthly-work.csv) | これも私の体感で、実測値ではありません。 |
 | [`data/weekly-results.csv`](data/weekly-results.csv) | MarginLabの測定結果です。新モデルのリリースは5月28日でした。 |
 | [`sources.md`](sources.md) | 記事に出てきた事実の出典 |
 
